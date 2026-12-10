@@ -207,4 +207,4 @@ Contributing to **upstream MeshCore**? Use their `dev` branch for PRs; open an I
 ## License & Legal Notice
 
 Licensed under the [MIT License](LICENSE) (see also [license.txt](license.txt)).
-Independent, non-commercial open-source fork; operators are responsible for local RF spectrum compliance and hardware safety (see [LEGAL.md](LEGAL.md) and [SECURITY.md](SECURITY.md)).
+Independent, non-commercial open-source fork; operators are responsible for local RF spectrum compliance and hardware safety (see [LEGAL.md](LEGAL.md) and [SECURITY.md](https://github.com/TinkeringDao/.github/blob/main/SECURITY.md)).
